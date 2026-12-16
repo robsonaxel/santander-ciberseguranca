@@ -1,32 +1,64 @@
-# Ambiente de Laboratório
+# 01 - Ambiente de Laboratório
 
 ## 1. Introdução
 
-Para a realização dos testes práticos de cibersegurança, foi desenvolvido um ambiente virtual utilizando o Oracle VirtualBox.
+Este laboratório foi desenvolvido para a realização de atividades práticas de cibersegurança, utilizando máquinas virtuais no Oracle VirtualBox.
 
-O laboratório foi utilizado para estudar serviços de rede, mecanismos de autenticação e vulnerabilidades em sistemas e aplicações.
+O ambiente foi configurado para estudar reconhecimento de rede, identificação de serviços, enumeração de informações e mecanismos de autenticação.
 
-## 2. Ferramentas e sistemas
+## 2. Infraestrutura utilizada
 
-- Kali Linux: sistema utilizado para realizar os testes de auditoria.
-- Metasploitable 2: máquina virtual vulnerável utilizada nos estudos.
-- DVWA: aplicação web vulnerável utilizada nos testes.
-- Oracle VirtualBox: plataforma de virtualização.
+### Máquina 01 - Kali Linux
+
+- Sistema operacional: Kali Linux
+- Endereço IP: 192.168.56.102
+- Função: máquina utilizada para auditoria e execução dos testes.
+- Plataforma: Oracle VirtualBox.
+
+### Máquina 02 - Metasploitable 2
+
+- Sistema operacional: Metasploitable 2
+- Endereço IP: 192.168.56.101
+- Função: máquina vulnerável utilizada como alvo de laboratório.
+- Serviços estudados: FTP e SMB.
+- Aplicação web: DVWA.
+- Plataforma: Oracle VirtualBox.
 
 ## 3. Configuração de rede
 
-As máquinas virtuais foram configuradas em uma rede Host-only, permitindo a comunicação entre os sistemas dentro do ambiente controlado.
+- Tipo de rede: Host-only.
+- Faixa de endereçamento: 192.168.56.0/24.
+- Kali Linux: 192.168.56.102.
+- Metasploitable 2: 192.168.56.101.
 
-## 4. Ferramentas de auditoria
+A configuração Host-only permite a comunicação entre as máquinas virtuais e o computador hospedeiro, mantendo o laboratório separado da rede externa, conforme a configuração do VirtualBox.
 
-- Nmap
-- Medusa
-- Enum4linux
+## 4. Ferramentas utilizadas
 
-## 5. Objetivo do laboratório
+| Ferramenta | Finalidade |
+|---|---|
+| Nmap | Reconhecimento de rede e serviços |
+| Medusa | Auditoria de autenticação |
+| Enum4linux | Enumeração SMB |
+| FTP Client | Acesso ao serviço FTP |
+| SMBClient | Consulta de compartilhamentos SMB |
 
-Criar um ambiente isolado para estudar reconhecimento de rede, enumeração de serviços e segurança dos mecanismos de autenticação.
+## 5. Cenários realizados
 
-## 6. Considerações
+Foram realizados três cenários de estudo:
 
-O laboratório foi utilizado exclusivamente para fins educacionais, sem realizar testes em sistemas externos.
+1. FTP: análise do serviço de transferência de arquivos.
+2. DVWA: análise do formulário de autenticação web.
+3. SMB: análise do serviço de compartilhamento de arquivos.
+
+## 6. Comunicação entre as máquinas
+
+A comunicação entre o Kali Linux e o Metasploitable 2 foi utilizada para realizar os testes no ambiente controlado.
+
+O reconhecimento da rede foi realizado com o Nmap.
+
+## 7. Considerações finais
+
+A montagem do laboratório permitiu criar um ambiente controlado para estudar ferramentas de auditoria, serviços de rede e vulnerabilidades relacionadas à autenticação.
+
+Todos os testes foram realizados exclusivamente nesse ambiente educacional.
