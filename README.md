@@ -74,10 +74,10 @@ santander-ciberseguranca/
 │   │   └── dvwa04.png
 │   └── smb/
 │       ├── smb01.png
-│       ├── smb02.jpg
+│       ├── smb02.png
 │       ├── smb03.png
-│       ├── smb04.jpg
-|       └── smb05.jpg
+│       ├── smb04.png
+|       └── smb05.png
 └── wordlists/
     ├── users.txt
     ├── pass.txt
