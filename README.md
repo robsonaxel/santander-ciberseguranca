@@ -76,7 +76,8 @@ santander-ciberseguranca/
 │       ├── smb01.png
 │       ├── smb02.jpg
 │       ├── smb03.png
-│       └── smb04.jpg
+│       ├── smb04.jpg
+|       └── smb05.jpg
 └── wordlists/
     ├── users.txt
     ├── pass.txt
