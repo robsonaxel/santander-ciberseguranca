@@ -1,111 +1,155 @@
-# 🔐 Santander - Cibersegurança do Zero à Prática
+Santander - Cibersegurança do Zero à Prática
 
-Projeto desenvolvido durante a formação **Santander - Cibersegurança do Zero à Prática**, oferecida pela [DIO](https://www.dio.me/).
+Projeto prático desenvolvido durante a formação Santander - Cibersegurança do Zero à Prática, oferecida pela DIO (Digital Innovation One).
 
-## 📌 Sobre o projeto
+Aviso de segurança: Todos os testes foram realizados exclusivamente em um ambiente de laboratório controlado e isolado (rede Host-only no Oracle VirtualBox), para fins estritamente educacionais. Nenhum sistema de terceiros foi utilizado como alvo.
 
-Este projeto tem como objetivo aplicar conhecimentos de cibersegurança por meio de testes práticos em um ambiente de laboratório controlado.
+Sobre o projeto
 
-Foram realizados testes de auditoria utilizando Kali Linux, Metasploitable 2 e DVWA, com foco na identificação de serviços, enumeração de informações e análise de mecanismos de autenticação.
+Este projeto aplica conhecimentos de cibersegurança por meio de testes práticos de reconhecimento de rede, enumeração de serviços, simulação de ataques de força bruta / password spraying e análise de medidas de prevenção.
 
-Os cenários trabalhados envolveram os protocolos FTP e SMB, além de uma aplicação web vulnerável (DVWA).
+Foram trabalhados três cenários principais:
 
-## 🎯 Objetivos
+FTP (21/tcp – vsftpd 2.3.4)
 
-- Compreender o funcionamento de ataques de força bruta.
-- Estudar vulnerabilidades relacionadas à autenticação.
-- Conhecer ferramentas utilizadas em auditorias de segurança.
-- Identificar serviços e portas disponíveis em uma rede.
-- Analisar a exposição de informações em serviços SMB.
-- Conhecer medidas de prevenção e mitigação.
+DVWA (80/tcp – aplicação web vulnerável em /dvwa/login.php)
 
-## 🖥️ Ambiente de laboratório
+SMB (139/tcp e 445/tcp – Samba smbd 3.X - 4.X)
 
-O ambiente foi construído utilizando máquinas virtuais no Oracle VirtualBox.
+Objetivos
 
-**Sistemas e aplicações:**
-- Kali Linux: máquina utilizada para os testes de auditoria.
-- Metasploitable 2: sistema vulnerável utilizado como ambiente de estudos.
-- DVWA: aplicação web vulnerável utilizada para testes de segurança.
-- VirtualBox: plataforma de virtualização.
+Compreender ataques de força bruta e password spraying em diferentes serviços (FTP, Web e SMB).
 
-## 🛠️ Ferramentas utilizadas
+Utilizar o Kali Linux, Nmap, Enum4linux e Medusa para auditoria de segurança em ambiente controlado.
 
-| Ferramenta | Finalidade |
-|---|---|
-| Nmap | Reconhecimento de rede e identificação de serviços |
-| Medusa | Auditoria de mecanismos de autenticação |
-| Enum4linux | Enumeração de informações SMB |
-| FTP Client | Acesso e interação com o serviço FTP |
-| SMBClient | Consulta de compartilhamentos SMB |
+Documentar processos técnicos, comandos, wordlists e validações de forma clara e estruturada.
 
-## 🧪 Cenários realizados
+Reconhecer vulnerabilidades comuns e propor medidas de mitigação.
 
-### 1. FTP
+Utilizar o GitHub como portfólio técnico.
 
-Estudo do serviço FTP, identificação do serviço no ambiente de laboratório e análise do processo de autenticação.
+Ambiente de laboratório
 
-**Ferramentas:** Nmap e Medusa.
+Máquina / Recurso
 
-### 2. DVWA
+Sistema / Plataforma
 
-Testes em formulário de autenticação de uma aplicação web vulnerável, estudando os riscos relacionados a tentativas automatizadas de login.
+Endereço IP
 
-**Ferramenta:** Medusa.
+Função
 
-### 3. SMB
+Kali Linux
 
-Estudo do protocolo SMB, enumeração de informações disponibilizadas pelo serviço e análise de mecanismos de autenticação e compartilhamento.
+kali-linux-2026.3-virtualbox-amd64
 
-**Ferramentas:** Nmap, Enum4linux, Medusa e SMBClient.
+192.168.56.102
 
-## 🛡️ Medidas de prevenção e mitigação
+Máquina de auditoria e testes
 
-Durante os estudos, foram consideradas as seguintes medidas de segurança:
+Metasploitable 2 (MS)
 
-- Utilização de senhas fortes e exclusivas.
-- Limitação de tentativas de autenticação.
-- Bloqueio temporário ou outras proteções contra tentativas suspeitas.
-- Monitoramento de logs de autenticação.
-- Restrição de acesso aos serviços de rede.
-- Desativação de serviços desnecessários.
-- Configuração segura dos compartilhamentos SMB.
-- Utilização de HTTPS em aplicações web.
+Ubuntu (64-bit) / Metasploitable
 
-## 📚 Aprendizados
+192.168.56.101
 
-A realização deste projeto permitiu desenvolver conhecimentos práticos sobre ferramentas de auditoria, reconhecimento de rede, enumeração de serviços e segurança de autenticação.
+Alvo vulnerável (FTP, SMB e DVWA)
 
-Também possibilitou compreender a importância da identificação de vulnerabilidades e da aplicação de medidas preventivas para proteger sistemas e serviços de rede.
+Rede
 
-## 📁 Estrutura do projeto
+Oracle VirtualBox (Host-only)
 
-```text
+192.168.56.0/24
+
+Rede isolada do laboratório
+
+Ferramentas utilizadas
+
+Ferramenta
+
+Finalidade
+
+Nmap
+
+Descoberta de hosts, portas abertas e detecção de versões
+
+Medusa
+
+Auditoria de mecanismos de autenticação (FTP, HTTP e SMB)
+
+Enum4linux
+
+Enumeração de informações SMB/NetBIOS
+
+FTP Client
+
+Conexão e validação manual de acesso ao serviço FTP
+
+SMBClient
+
+Consulta de compartilhamentos SMB
+
+Estrutura do projeto
+
 santander-ciberseguranca/
-│
 ├── README.md
-│
 ├── docs/
 │   ├── 01-ambiente.md
 │   ├── 02-ftp.md
 │   ├── 03-dvwa.md
 │   ├── 04-smb.md
 │   ├── 05-mitigacoes.md
-│   └── ferramentas-utilizadas.md
-│
-└── evidencias/
-    ├── ambiente/
-    ├── ftp/
-    ├── dvwa/
-    └── smb/
-```
+│   └── 06-ferramentas-utilizadas.md
+├── evidencias/
+│   ├── ambiente/
+│   │   ├── ambiente01.png
+│   │   ├── ambiente02.png
+│   │   ├── ambiente03.png
+│   │   └── ambiente04.png
+│   ├── ftp/
+│   │   ├── inicio01.png
+│   │   ├── inicio02.png
+│   │   ├── inicio03.png
+│   │   ├── inicio04.png
+│   │   ├── inicio05.png
+│   │   ├── inicio06.png
+│   │   ├── ftp01.png
+│   │   ├── ftp02.jpg
+│   │   └── ftp03.jpg
+│   ├── dvwa/
+│   │   ├── dvwa01.png
+│   │   ├── dvwa02.png
+│   │   ├── dvwa03.png
+│   │   └── dvwa04.png
+│   └── smb/
+│       ├── smb01.png
+│       ├── smb02.jpg
+│       ├── smb03.png
+│       └── smb04.jpg
+└── wordlists/
+    ├── users.txt
+    ├── pass.txt
+    ├── smb_users.txt
+    └── senhas_spray.txt
 
-## ⚠️ Aviso de segurança
 
-Todos os testes foram realizados em ambiente de laboratório controlado, exclusivamente para fins educacionais. Nenhum sistema de terceiros foi utilizado como alvo.
+Documentação detalhada
 
----
+01 - Ambiente de Laboratório
 
-**Formação:** Santander - Cibersegurança do Zero à Prática
+02 - Auditoria do Serviço FTP
 
-**Plataforma:** DIO - Digital Innovation One
+03 - Análise de Autenticação DVWA
+
+04 - Auditoria do Serviço SMB
+
+05 - Medidas de Prevenção e Mitigação
+
+06 - Ferramentas Utilizadas
+
+Aprendizados
+
+A realização deste projeto permitiu desenvolver conhecimentos práticos sobre reconhecimento de rede, enumeração de serviços, auditoria de autenticação e análise crítica de resultados de ferramentas (incluindo identificação de falsos positivos). Também reforçou a importância de medidas preventivas como senhas fortes, limitação de tentativas, desativação de protocolos inseguros e monitoramento contínuo de logs.
+
+Formação: Santander - Cibersegurança do Zero à Prática
+
+Plataforma: DIO - Digital Innovation One
