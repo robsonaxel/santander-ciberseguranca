@@ -65,8 +65,8 @@ santander-ciberseguranca/
 │   │   ├── inicio05.png
 │   │   ├── inicio06.png
 │   │   ├── ftp01.png
-│   │   ├── ftp02.jpg
-│   │   └── ftp03.jpg
+│   │   ├── ftp02.png
+│   │   └── ftp03.png
 │   ├── dvwa/
 │   │   ├── dvwa01.png
 │   │   ├── dvwa02.png
