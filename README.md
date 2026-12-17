@@ -65,8 +65,8 @@ santander-ciberseguranca/
 │   │   ├── inicio05.png
 │   │   ├── inicio06.png
 │   │   ├── ftp01.png
-│   │   ├── ftp02.png
-│   │   └── ftp03.png
+│   │   ├── ftp02.jpg
+│   │   └── ftp03.jpg
 │   ├── dvwa/
 │   │   ├── dvwa01.png
 │   │   ├── dvwa02.png
@@ -74,9 +74,10 @@ santander-ciberseguranca/
 │   │   └── dvwa04.png
 │   └── smb/
 │       ├── smb01.png
-│       ├── smb02.png
+│       ├── smb02.jpg
 │       ├── smb03.png
-│       └── smb04.png
+│       ├── smb04.jpg
+|       └── smb05.jpg
 └── wordlists/
     ├── users.txt
     ├── pass.txt
